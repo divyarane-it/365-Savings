@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My 365 Savings Journey - 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">💜 My Savings Journey</div>
+    <p>365 Days • 365 Dreams • One Savings Goal</p>
+    <h1>My 365 Savings Challenge</h1>
+    <p class="subtitle">A little saving every day makes a big difference.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <div>
+        <span class="tag">MY YEARLY GOAL · 2027</span>
+        <h2>Saving for a better tomorrow ✨</h2>
+        <p>One day at a time, one rupee at a time!</p>
+      </div>
+      <div class="goal-icon">💜</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>Total Target</span>
+        <h2>₹66,795</h2>
+      </div>
+
+      <div class="stat-card">
+        <span>Total Saved</span>
+        <h2 id="totalSaved">₹0</h2>
+      </div>
+
+      <div class="stat-card">
+        <span>Remaining</span>
+        <h2 id="remaining">₹66,795</h2>
+      </div>
+
+      <div class="stat-card">
+        <span>Days Completed</span>
+        <h2 id="completedDays">0 / 365</h2>
+      </div>
+    </section>
+
+    <section class="progress-section">
+      <div class="progress-heading">
+        <h3>Your Savings Progress</h3>
+        <span id="progressPercent">0%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p id="progressMessage">Your savings journey starts here! 💜</p>
+    </section>
+
+    <section class="calendar-section">
+      <div class="section-heading">
+        <div>
+          <h2>My Savings Calendar</h2>
+          <p>Tick the day once you save your money.</p>
+        </div>
+        <select id="monthFilter">
+          <option value="all">All Months</option>
+        </select>
+      </div>
+
+      <div class="legend">
+        <span><i class="dot saved"></i> Saved</span>
+        <span><i class="dot pending"></i> Pending</span>
+      </div>
+
+      <div class="calendar" id="calendar"></div>
+    </section>
+
+    <section class="summary">
+      <h2>Monthly Savings Summary 📊</h2>
+      <div id="monthlySummary" class="monthly-grid"></div>
+    </section>
+
+    <footer>
+      <p>Made with 💜 for my 2027 savings journey.</p>
+      <p>Your progress is saved in this browser.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
