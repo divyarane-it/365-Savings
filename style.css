@@ -323,3 +323,92 @@ footer {
     font-size: 17px;
   }
 }
+
+/* SUPABASE LOGIN & SIGNUP */
+
+.auth-section {
+    background: #ffffff;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(120, 80, 180, 0.10);
+    text-align: center;
+}
+
+.auth-section h2 {
+    color: #7952a5;
+    margin-bottom: 10px;
+}
+
+.auth-section p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.auth-forms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.auth-forms form {
+    background: #f8f4ff;
+    padding: 22px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.auth-forms h3 {
+    color: #7952a5;
+}
+
+.auth-forms input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded0f5;
+    border-radius: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.auth-forms button,
+#logoutButton {
+    background: #9270c5;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.auth-forms button:hover,
+#logoutButton:hover {
+    background: #7952a5;
+}
+
+#userPanel {
+    background: #f3edff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+#authMessage {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .auth-forms {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-section {
+        padding: 20px;
+    }
+}
