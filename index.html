@@ -17,6 +17,58 @@
   </header>
 
   <main class="container">
+    
+<section class="auth-section" id="authSection">
+  <h2>☁️ Save Your Progress Online</h2>
+  <p>Sign up or log in to access your savings from any device.</p>
+
+  <div class="auth-forms" id="authForms">
+
+    <form id="signupForm">
+      <h3>Create Account</h3>
+      <input
+        type="email"
+        id="signupEmail"
+        placeholder="Your email address"
+        required
+      >
+      <input
+        type="password"
+        id="signupPassword"
+        placeholder="Create password (minimum 6 characters)"
+        minlength="6"
+        required
+      >
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <form id="loginForm">
+      <h3>Welcome Back</h3>
+      <input
+        type="email"
+        id="loginEmail"
+        placeholder="Your email address"
+        required
+      >
+      <input
+        type="password"
+        id="loginPassword"
+        placeholder="Your password"
+        required
+      >
+      <button type="submit">Log In</button>
+    </form>
+
+  </div>
+
+  <div id="userPanel" hidden>
+    <p>Logged in as: <strong id="userEmail"></strong></p>
+    <button type="button" id="logoutButton">Log Out</button>
+  </div>
+
+  <p id="authMessage" role="status"></p>
+</section>
+
 
     <section class="welcome">
       <div>
